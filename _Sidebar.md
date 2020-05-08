@@ -1,1 +1,1 @@
-# 金融危机 
+[金融危机](https://github.com/kail2016/Book/wiki/Home/_edit#%E9%87%91%E8%9E%8D%E5%8D%B1%E6%9C%BA)
